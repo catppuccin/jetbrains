@@ -8,7 +8,7 @@ plugins {
     // Java support
     id("java")
     // Kotlin support
-    id("org.jetbrains.kotlin.jvm") version "2.4.21"
+    id("org.jetbrains.kotlin.jvm") version "2.5.0"
     // Gradle IntelliJ Platform Plugin
     id("org.jetbrains.intellij.platform") version "2.20.0"
     // Gradle Changelog Plugin
