@@ -130,7 +130,7 @@ accent: "mauve"
     <option name="ScrollBar.Mac.thumbBorderColor" value="{{ surface0.hex }}"/>
     <option name="ScrollBar.Mac.hoverThumbColor" value="{{ surface1.hex }}"/>
     <option name="ScrollBar.Mac.hoverThumbBorderColor" value="{{ surface1.hex }}"/>
-    <option name="TAB_UNDERLINE" value="{{ mauve.hex }}"/>
+    <option name="TAB_UNDERLINE" value="{{ flavor.colors[accent].hex }}"/>
     <option name="TAB_UNDERLINE_INACTIVE" value="{{ text.hex }}"/>
     <option name="TEARLINE_COLOR" value="{{ surface0.hex }}"/>
     <option name="VCS_ANNOTATIONS_COLOR_1" value="{{ self::vcs_annotations(a=0.4) }}"/>
@@ -2906,13 +2906,13 @@ accent: "mauve"
     </option>
     <option name="TAB_SELECTED">
       <value>
-        <option name="FOREGROUND" value="{{ mauve.hex }}"/>
+        <option name="FOREGROUND" value="{{ flavor.colors[accent].hex }}"/>
         <option name="BACKGROUND" value="{{ tab_selected_background.hex }}"/>
       </value>
     </option>
     <option name="TAB_SELECTED_INACTIVE">
       <value>
-        <option name="FOREGROUND" value="{{ mauve.hex }}"/>
+        <option name="FOREGROUND" value="{{ flavor.colors[accent].hex }}"/>
         <option name="BACKGROUND" value="{{ tab_selected_background.hex }}"/>
       </value>
     </option>

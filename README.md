@@ -60,6 +60,8 @@ There are 4 lovely flavours for you to choose from: **Latte**, **Frappé**, **Ma
 2. Pick your favourite flavour
 3. **(Optional)** Restart your IDE
 
+To build the theme with a different accent, see [Build with a custom accent](CONTRIBUTING.md#build-with-a-custom-accent).
+
 ### Code Editor
 
 1. Head to <kbd>Settings</kbd> → <kbd>Editor</kbd> → <kbd>Color Scheme</kbd>

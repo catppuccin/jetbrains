@@ -12,6 +12,8 @@
 
 ### Fixed
 
+- Selected editor tab text and underline now follow the accent chosen at build time.
+
 ### Security
 
 ## 3.6.2 - 2026-11-08

@@ -30,6 +30,20 @@ for contributors.
 
 - [Whiskers](https://whiskers.catppuccin.com/getting-started/installation/)
 
+### Build with a custom accent
+
+With Whiskers and JDK 21 installed, run these commands from the repository root to build all four flavours with Peach.
+
+```sh
+whiskers --overrides '{"accent":"peach"}' templates/ui.theme.tera
+whiskers --overrides '{"accent":"peach"}' templates/editor.tera
+./gradlew buildPlugin
+```
+
+Use the same palette name (e.g. `peach`, `blue`, or `green`) in both commands so the interface and editor tabs match.
+Install the ZIP from `build/distributions/` via **Settings → Plugins → ⚙ → Install Plugin from Disk**.
+To restore the default Mauve, rebuild after omitting `--overrides` and its argument from both Whiskers commands.
+
 ### Debugging Tools
 
 JetBrains provide internal debugging tools to aid with theme creation. Please refer to the documentation below:
